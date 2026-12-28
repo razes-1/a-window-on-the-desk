@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A window on the desk</title><meta name="description" content="How my old phone became a calm little campsite that shows me the time, the weather and my day."><meta property="og:title" content="A window on the desk"><meta property="og:description" content="How my old phone became a calm little campsite that shows me the time, the weather and my day."><meta property="og:image" content="https://razes-1.github.io/a-window-on-the-desk/pictures/night-lake.jpg">
+<style>
+@font-face{font-family:N;src:url(fonts/nunito.ttf);font-weight:200 1000}
+body{margin:0;background:#0d1220;color:#d9d6d0;font:500 19px/1.65 N,system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:0 22px 90px}
+h1{font-size:clamp(38px,7vw,62px);line-height:1.08;margin:.2em 0 .25em;color:#f6f2ea;font-weight:800;text-wrap:balance}
+h2{font-size:31px;line-height:1.2;margin:2.6em 0 .5em;color:#f6f2ea;font-weight:800;text-wrap:balance}
+h3{font-size:20px;margin:1.7em 0 .2em;color:#ffc27a;font-weight:800}
+p{margin:.8em 0}.lead{font-size:23px;line-height:1.5;color:#efeae1}
+figure{margin:1.8em 0}figure img{display:block;width:100%;border-radius:14px}
+@media(min-width:1000px){figure.wide{margin-left:-110px;margin-right:-110px}}
+figcaption{font-size:16px;color:#a5a5b0;margin-top:.6em}
+blockquote{margin:1.6em 0;padding:.1em 0 .1em 1.1em;border-left:4px solid #e8823a;color:#f6f2ea;font-size:22px;line-height:1.45;font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.two{grid-template-columns:1fr}}
+.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:1.8em 0}.three figure{margin:0}@media(max-width:760px){.three{grid-template-columns:1fr}}@media(min-width:1000px){.three{margin-left:-110px;margin-right:-110px}}
+ol,ul{padding-left:1.2em}li{margin:.45em 0}b{color:#f6f2ea}
+a{color:#ffc27a}
+</style>
+<main>
+<h1>A window on the desk</h1>
+<p class="lead">How my old phone became a calm little campsite that shows me the time, the weather and my day.</p>
+<figure class="wide"><img src="pictures/night-lake.jpg" alt="The phone on a dark desk behind a keyboard, showing a snowy lakeside at night with a tent and a campfire"><figcaption>My desk, 28 December 2026. The town is set to Reykjavik for the photo, and the snow was picked by hand.</figcaption></figure>
+
+<h2>I only wanted to know the time</h2>
+<p>I noticed something about myself. Whenever I wanted to check my calendar, or the weather, or even just the time, I'd pick up my phone. And I almost never stopped there. I'd check the time, then open a different app, then social media or something like that, and I'd end up wasting a lot of time.</p>
+<p>It happened in the evenings too. I like to turn off the other screens and write in a notebook. Sometimes I'd want to see what was on my agenda for the next day, so I'd pick up the phone, and from there, again, I'd open different apps instead of the one I needed.</p>
+<p>I wanted something simpler. I want to see my calendar, but just the calendar. I want to see the time, but just the time. I don't want to go through a bunch of apps every time I need to know one small thing.</p>
+<p>And I had an old OPPO A53s that nobody was using. So I thought, what if that one just stays on my desk and shows me those few things?</p>
+<p>One thing before I go on: I didn't write the code. I built this together with Claude. I gave the ideas and the tweaks and made all the decisions, and Claude did the programming, the drawing and the testing.</p>
+
+<h2>First the feeling, then the features</h2>
+<p>I didn't want to start with the features. I wanted to get the look right first. The word I kept using was comfort. I wanted to look at it and feel, like, a sigh of relief.</p>
+<figure><img src="pictures/1-first-sketch.png" alt="First sketch: a lakeside in large pixels, with a person beside a tent"><figcaption>The first sketch. The weather and the calendar were made up.</figcaption></figure>
+<p>If you look next to the tent, there's a person. I asked Claude to take them out. <b>I'm the one looking at the screen, so I'm the one who is there.</b> The tent, the log and the fire stayed.</p>
+<p>Then I wanted a second place: a clearing with forest all around, where the trail disappears between the trees and you feel a bit lost.</p>
+
+<h2>Too bright to rest my eyes on</h2>
+<p>The scenes were pretty, but the sun and the white fog were hard to look at. And this is on my desk all day, so it can't be tiring. We turned the light down, and later turned the colours up a little, by 5 to 10 percent.</p>
+<figure class="wide"><img src="pictures/6-softer-light.png" alt="The clearing before and after the light was softened"><figcaption>Before and after: softer sun, softer clouds, a darker calendar box.</figcaption></figure>
+<p>I'm trying to work on the idea that nothing has to be perfect the first time. But some things I just can't let go. On cloudy days, the clouds were passing in front of the tree instead of behind it. I knew it was only a test phase, but I couldn't accept it, not even as a test. So we had to change it.</p>
+
+<h2>Finding the style by going too far both ways</h2>
+<p>The visual part was what worried me the most. In the first version the pixels were too big. Then we tried it completely smooth, and that was a bit too much. So Claude drew the same picture in several ways, and I compared them until one felt right.</p>
+<figure class="wide"><img src="pictures/9-three-styles.png" alt="The same tent in large pixels, in the chosen finer pixels, and fully smooth"><figcaption>The same tent three times. From a distance the chosen one looks clean. Up close you still see the pixels.</figcaption></figure>
+<p>Once I'd chosen, Claude wrote the style down as rules: the size of a pixel, how many colours, where the light comes from, how bright a scene may be. A small program checks every new picture against them. So if I want a new place one day, a city for example, it will look like it belongs with the others.</p>
+<p>This is what I said when I saw it come together:</p>
+<blockquote>"This was my biggest fear when thinking of developing something. But it's looking great."</blockquote>
+<p>Then I noticed the sky. It was made of tiny dots, and it looked wrong to me. Now it's smooth.</p>
+<figure class="wide"><img src="pictures/11-sky.png" alt="Close-up of the sky with dots and without"><figcaption>The sky with dots, and smooth.</figcaption></figure>
+
+<h2>Then I saw it on the real phone</h2>
+<p>The first version went onto the phone over Wi-Fi. It only knew the time, the date and the two places. But as soon as I had it in front of me, I started noticing things I hadn't seen in the pictures on the computer:</p>
+<ul>
+<li><b>The birds</b> flapped their wings but never went anywhere. I had them removed.</li>
+<li><b>The text</b> was dark in one weather and white in the next. Now it's dark by day, and white from sunset until the morning.</li>
+<li><b>The clock</b> was moving. I wasn't sure if I was imagining it, so I asked.</li>
+</ul>
+<blockquote>"When it changed the number, […] it moved slightly to the left. I don't know if I'm tripping."</blockquote>
+<p>I wasn't. Claude had made the clock move a few pixels every minute, on purpose, to protect the screen. I had no idea that was a thing. If the same picture stays in the same spot for a very long time, it can leave a mark on the screen. It's called burn-in. So I learned something new there.</p>
+<p>It did bother me at first, though, so now it only moves every ten minutes.</p>
+<div class="two"><figure><img src="pictures/phone-0.1-first-time.png" alt="Version 0.1 on the phone"><figcaption>Version 0.1, birds included.</figcaption></figure><figure><img src="pictures/phone-0.6-round-font.png" alt="Version 0.6 on the phone"><figcaption>Version 0.6: no birds, a warmer font.</figcaption></figure></div>
+<p>Even the font mattered. The first one felt too serious to me, all straight lines. I wanted something rounder and warmer.</p>
+
+<h2>Bringing in the world outside</h2>
+<p>When I was happy with the look, we added the real information. If it rains outside, it rains at the camp. The fire is lit when the sun has really gone down, so earlier in winter and later in summer. The calendar shows what is left of my day, and the next days are one tap away.</p>
+<div class="three"><figure><img src="pictures/close-night.jpg" alt="The phone showing a snowy lakeside at night, with Reykjavik as the town"><figcaption>Reykjavik: 2 degrees, already night. Snow picked by hand.</figcaption></figure><figure><img src="pictures/close-rain.jpg" alt="The phone showing rain over a dark forest clearing, with Paris as the town"><figcaption>Paris: light rain. The fire is out, the tent is lit.</figcaption></figure><figure><img src="pictures/close-day.jpg" alt="The phone showing a sunny forest clearing, with Rio de Janeiro as the town"><figcaption>Rio de Janeiro: 29 degrees and sun.</figcaption></figure></div>
+<p>For these photos I set it to three different towns, all within five minutes. The clock stays on the time at my desk. The light and the weather come from the town.</p>
+<figure><img src="pictures/calendar-example.png" alt="The dashboard with a small calendar box"><figcaption>An early version of the calendar, with made-up events.</figcaption></figure>
+<p>I didn't want my location to be always on just because of this app. So I can type a town, or let the phone look, and then only roughly. If I allow it to look again while the dashboard is open, it notices when I'm in a new city.</p>
+<figure><img src="pictures/12-first-real-weather.png" alt="The phone showing 18 degrees, partly cloudy, over the forest clearing"><figcaption>The first real weather on the phone, 28 December, 15:38.</figcaption></figure>
+<p>The sunset took some work. At first the phone turned golden while it was still bright outside. I wanted to see golden hour on the phone, look up, and see it outside too. So we changed it, and that same evening the phone turned golden, I looked out of the window, and it was the same colour.</p>
+<figure><img src="pictures/close-menu.jpg" alt="The phone with its menu open: two places, the kinds of weather, the town and the calendar"><figcaption>A small menu at the bottom: the place, the weather, the town, the calendar.</figcaption></figure>
+
+<h2>Talking to it</h2>
+<p>There was one more thing I wanted. I wanted to talk to Claude from my desk, without looking for my headphones and without leaving the dashboard. I'd found out that the voice chat in Claude's app keeps going when you open another app. So maybe all I needed was a button.</p>
+<p>It took a few tries. The first version only opened an empty chat, with no voice. Then I remembered that Claude's widget for the home screen has a voice button, and that was the way in. The dashboard presses that button for me and comes back.</p>
+<p>Hanging up was harder. The buttons for it passed every test on the computer, and twice I tried them on the phone and saw nothing. The first time, the app was listening for the wrong kind of notification. The second time, it needed a permission, and the way to give it was hidden in a menu I had never opened. Now the question is right next to the button.</p>
+<figure class="wide"><img src="pictures/whole-desk.jpg" alt="The whole desk in the evening: a dark monitor with a light bar, headphones, a small bust, a keyboard, and the phone glowing in the middle"><figcaption>My desk in the evening. The computer screen is off, the phone stays on.</figcaption></figure>
+
+<h2>How it works, in plain words</h2>
+<h3>The pictures</h3>
+<p>There are two places, four times of day and five kinds of weather, so 40 scenes. Nobody painted them one by one. Code draws them from shared parts, like trees, a tent and a moon, and changes the light and the colours. Each scene is saved as two still pictures, sky and land. The clouds, rain, snow, mist, fire and smoke are drawn live between and in front of them.</p>
+<h3>The weather</h3>
+<p>Every 15 minutes the app sends a rough position to a free weather service, Open-Meteo. It gets back the temperature, how it feels, the lowest and highest of the day, the chance of rain, and a number for the kind of weather. 61 means light rain, for example. The app turns that number into one of the five scenes. It's the best estimate for my area, not a sensor at my window, so sometimes it's wrong.</p>
+<h3>The sun</h3>
+<p>Sunrise and sunset don't come from the internet. The phone works them out with a formula, from the date, the position and the tilt of the Earth. Claude compared it with published times in six cities, and it was right to within about two minutes.</p>
+<h3>The calendar</h3>
+<p>The app reads the calendar that is already on the phone, and only because I allowed it. It can't change anything in it. The page that shows my events is only allowed to talk to the weather service.</p>
+<h3>The app</h3>
+<p>It's a web page inside a small Android app. The page draws everything. The Android part keeps the screen on while charging, dims it at night, and asks for permission. Without internet, the clock and the scenes keep going.</p>
+<h3>The voice</h3>
+<p>The talking happens in the Claude app, which has the microphone. My dashboard has no microphone permission. It starts the chat through Claude's widget, covers the screen with a picture of itself for the few seconds that takes, and passes on Mute and Hang up.</p>
+
+<h2>What went wrong</h2>
+<p>Quite a few things. These are the ones worth telling.</p>
+<ul>
+<li><b>A test that tested nothing.</b> Claude split the tests up to run faster, and one whole group was skipped without a word. The result still looked fine. So count how many tests ran, don't only look for "passed".</li>
+<li><b>A pretend internet that was real.</b> The weather tests should have used a made-up service, but they went online. They searched for a town called Nowhere, and found several.</li>
+<li><b>The invisible question.</b> The phone was asking for permission, but nothing showed. An older question was still open and was hiding the new one.</li>
+<li><b>Buttons that worked only on the computer.</b> Mute and Hang up were tested with a pretend chat, built on the same wrong idea as the app. A test like that only proves what you already believe.</li>
+</ul>
+
+<h2>Who did what</h2>
+<p>The idea was mine, and so were the decisions: what to build, what to remove, and when it felt right. I tried it on the real phone and said what bothered me. Claude wrote the code, made the drawings and ran the tests. We worked by talking, much of it out loud. Claude also helped me write this page.</p>
+
+<h2>What comes next</h2>
+<ul><li>I'm using it every day for two weeks. Then I'll see if it was worth the trouble.</li><li>It needs a proper stand.</li><li>Maybe a new place: a city, seen from an apartment.</li></ul>
+</main></html>
