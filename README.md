@@ -8,6 +8,6 @@ How my old phone became a calm little campsite that shows me the time, the weath
 
 I had the ideas and made the decisions. Claude did the programming, the drawing and the testing.
 
-This repository has the story and its pictures. The app's code isn't here for now: I'm still testing it on my own desk.
+This repository has the story and its pictures. The app is called Clearing App now, and you can **[try it in your browser](https://razes-1.github.io/clearing-app/)**. How it works and what I decided is in [its own repository](https://github.com/razes-1/clearing-app). The full code stays private while I'm testing it on my own desk.
 
 The font is Nunito, under the licence in `fonts/`. The weather comes from [Open-Meteo](https://open-meteo.com).
